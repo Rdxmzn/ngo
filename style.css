@@ -1,0 +1,402 @@
+
+/*
+Theme Name: Naari Shakti Pro
+Author: Ajay Kumar
+Version: 1.0
+Description: Premium NGO WordPress Theme
+Text Domain: naari-shakti-pro
+*/
+
+/* =========================
+   ROOT VARIABLES
+========================= */
+
+:root{
+    --primary:#ff6b00;
+    --primary-dark:#e85f00;
+    --secondary:#ff8c42;
+    --dark:#1f2937;
+    --light:#ffffff;
+    --gray:#6b7280;
+    --bg:#fff7f0;
+    --border:#ececec;
+}
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    line-height:1.7;
+    color:#333;
+    background:#fff;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+a{
+    text-decoration:none;
+    transition:.3s;
+}
+
+a:hover{
+    color:var(--primary);
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.topbar{
+    background:var(--dark);
+    color:#fff;
+    font-size:14px;
+    padding:10px 0;
+}
+
+.topbar .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.site-header{
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:#fff;
+    box-shadow:0 2px 12px rgba(0,0,0,.08);
+}
+
+.main-navbar{
+    padding:15px 0;
+}
+
+.main-navbar .container{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo img{
+    max-height:60px;
+}
+
+/* =========================
+   MENU
+========================= */
+
+.menu{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+.menu li a{
+    color:var(--dark);
+    font-weight:600;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-primary{
+    background:var(--primary);
+    color:#fff;
+    padding:14px 28px;
+    border-radius:6px;
+    display:inline-block;
+}
+
+.btn-primary:hover{
+    background:var(--primary-dark);
+    color:#fff;
+}
+
+.btn-secondary{
+    border:2px solid #fff;
+    color:#fff;
+    padding:14px 28px;
+    border-radius:6px;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section{
+    min-height:700px;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(
+    rgba(255,107,0,.80),
+    rgba(255,107,0,.80)
+    ),
+    url('../images/hero.jpg');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    color:#fff;
+    max-width:700px;
+}
+
+.hero-content h1{
+    font-size:64px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section{
+    padding:90px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:42px;
+    color:var(--dark);
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:12px;
+}
+
+.about-content h2{
+    margin-bottom:20px;
+}
+
+/* =========================
+   PROGRAMS
+========================= */
+
+.program-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.program-card{
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.program-card:hover{
+    transform:translateY(-8px);
+}
+
+/* =========================
+   COUNTERS
+========================= */
+
+.counter-section{
+    background:var(--bg);
+}
+
+.counter-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+    text-align:center;
+}
+
+.counter-number{
+    font-size:50px;
+    font-weight:700;
+    color:var(--primary);
+}
+
+/* =========================
+   EVENTS
+========================= */
+
+.event-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.event-card{
+    background:#fff;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.event-card img{
+    width:100%;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.gallery-grid img{
+    width:100%;
+    border-radius:8px;
+}
+
+/* =========================
+   DONATION
+========================= */
+
+.donation-section{
+    background:var(--primary);
+    color:#fff;
+    text-align:center;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    margin-bottom:15px;
+    border-radius:6px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:var(--dark);
+    color:#fff;
+    padding:70px 0;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:40px;
+}
+
+/* =========================
+   WHATSAPP BUTTON
+========================= */
+
+.whatsapp-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#25d366;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    font-size:28px;
+    z-index:999;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:991px){
+
+.hero-content h1{
+    font-size:42px;
+}
+
+.program-grid,
+.counter-grid,
+.event-grid,
+.gallery-grid,
+.about-grid,
+.footer-grid{
+    grid-template-columns:1fr;
+}
+
+.topbar .container{
+    flex-direction:column;
+    gap:10px;
+}
+
+}
+
+@media(max-width:576px){
+
+.hero-content h1{
+    font-size:34px;
+}
+
+section{
+    padding:60px 0;
+}
+
+}
+
